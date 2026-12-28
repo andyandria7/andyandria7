@@ -2,11 +2,11 @@
 
 **React Native mobile developer** based in Antananarivo, Madagascar. I build mobile apps and understand what's behind them, from the REST API to the database.
 
-- 📱 Currently building the Android app of **IRC.APP**, a healthcare access platform incubated by Orange Digital Center (not released yet). I also contribute to its Next.js website.
+- 📱 Currently building the Android and iOS app of **IRC.APP** with React Native, Expo and TypeScript, a healthcare access platform incubated by Orange Digital Center (not released yet). I also contribute to its Next.js website.
 - 🏆 **National winner of the Orange Summer Challenge 2026**, as part of a team. International stage in progress.
 - 💼 Internships: mobile at **NirInfo**, full-stack web at **Hulsia**, game development at **Infinity Creative**
 - 🎓 Bachelor's degree in Computer Science, **ESMIA University**
-- 🎯 Next goal: building for iOS as well as Android
+- 🎯 Next goal: releasing it on Google Play and the App Store
 
 ## 📌 Featured projects
 
@@ -18,7 +18,7 @@
 
 ## 🛠️ Tech stack
 
-**Mobile:** React Native · Expo · Android  
+**Mobile:** React Native · Expo · Android · iOS  
 **Web:** JavaScript · TypeScript · React · Next.js · Vue.js  
 **Back-end:** Laravel · CodeIgniter 4 · REST APIs · JWT · MySQL  
 **Tools:** Git · Docker · Linux · Figma
